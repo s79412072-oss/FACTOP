@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "factop",
+  "version": "${version}",
+  "name": "FACTOP",
+  "description": "FACTOP client-side utility and visual menu mod.",
+  "authors": ["FACTOP"],
+  "environment": "client",
+  "entrypoints": { "client": ["ru.factop.client.FactopClient"] },
+  "depends": { "fabricloader": ">=0.19.2", "minecraft": "26.1.2", "java": ">=25", "fabric-api": "*" }
+}
